@@ -1,12 +1,10 @@
 import type { Metadata, Viewport } from "next";
-import { inter } from "next/font/google";
+import { Inter, Roboto } from "next/font/google";
 import { site } from "@/lib/content";
 import "./globals.css";
 
-const inter = Inter({
-  subsets: ["latin"],
-  variable: "--font-inter",
-});
+const inter = Inter({subsets: ["latin"],variable: "--font-inter",});
+const display = Roboto({subsets: ["latin"],variable: "--font-display",});
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
@@ -22,7 +20,7 @@ export const viewport: Viewport = { width: "device-width", initialScale: 1, them
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${display.variable} ${body.variable}`}>
+     <html lang="en" className={`${inter.variable} ${display.variable}`}>
       <body>{children}</body>
     </html>
   );

@@ -22,8 +22,8 @@ export const nav = [
 export const demo = { label: "Request Demo", href: `${S}/request-demo/` };
 
 export const hero = {
-  desktop: `${U}/2025/10/eCube-Web-Banner-01.jpg`,
-  mobile: `${U}/2026/05/eCube-Mobile-Banner.jpg`,
+  desktop: "/club-banner.jpg",
+  mobile: "/club-banner.jpg",
   kicker: "Optimize Operations & Enhance Member Experience with",
   title: "Fully Automated Club Management Software",
   cta: [demo, { label: "Know More", href: nav[1].href }],

@@ -4,15 +4,9 @@
 
 html { scroll-behavior: smooth; }
 body { @apply bg-paper font-sans text-ink antialiased; }
-:focus-visible { outline: 2px solid #F26B21; outline-offset: 3px; border-radius: 6px; }
-
-@keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
-.marquee-track { display: flex; width: max-content; animation: marquee 70s linear infinite; }
-.marquee-track.reverse { animation-direction: reverse; }
-.marquee:hover .marquee-track { animation-play-state: paused; }
+:focus-visible { outline: 2px solid #9ab83b; outline-offset: 3px; border-radius: 6px; }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .marquee-track { animation: none; }
   *, *::before, *::after { transition-duration: 0.01ms !important; }
 }

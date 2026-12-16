@@ -3,8 +3,15 @@ const config: Config = {
   content: ["./app/**/*.{ts,tsx}", "./components/**/*.{ts,tsx}"],
   theme: {
     extend: {
-      colors: { brand: { DEFAULT: "#F26B21", deep: "#D4520C", soft: "#FFE9DB" }, ink: "#1E1B18", paper: "#F7F6F4" },
-      fontFamily: { display: ["var(--font-display)", "system-ui", "sans-serif"], sans: ["var(--font-body)", "system-ui", "sans-serif"] },
+      colors: {
+        brand: { DEFAULT: "#F26B21", deep: "#D4520C", soft: "#FFE9DB" },
+        ink: "#17241D",
+        paper: "#F5F4ED",
+        forest: "#18382E",
+        moss: "#547763",
+        lime: "#D7ED75",
+      },
+      fontFamily: { display: ["var(--font-display)", "system-ui", "sans-serif"], sans: ["var(--font-inter)", "system-ui", "sans-serif"] },
     },
   },
   plugins: [],
